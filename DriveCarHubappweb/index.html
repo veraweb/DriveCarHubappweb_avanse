@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>DriveCarHub</title>
+  <link rel="stylesheet" href="css-style.css">
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar">
+  <div class="logo">🚗 DriveCarHub</div>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#opiniones">Opiniones</a>
+  </nav>
+
+  <a href="login.html" class="btn-login" id="loginBtn">Iniciar Sesión</a>
+  <button class="btn-login" id="logoutBtn" style="display:none;">
+    Cerrar Sesión
+  </button>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <h1>Tu Viaje Empieza Aquí</h1>
+    <p>Alquiler de vehículos en Guayaquil, rápido y seguro.</p>
+    <a href="#catalogo" class="btn-primary">Ver Vehículos</a>
+  </div>
+</section>
+
+<!-- ===== CATÁLOGO ===== -->
+<section class="catalogo" id="catalogo">
+  <h2>Catálogo de Vehículos</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="img/spark.jpg">
+      <h3>Chevrolet Spark 2022</h3>
+      <p>4 pasajeros · Automático · Económico</p>
+      <span>$19 / día</span>
+      <button onclick="reservarVehiculo('Chevrolet Spark 2022','$19')">Alquilar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/picanto.jpg">
+      <h3>Kia Picanto 2023</h3>
+      <p>4 pasajeros · Automático · Ciudad</p>
+      <span>$20 / día</span>
+      <button onclick="reservarVehiculo('Kia Picanto 2023','$20')">Alquilar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/accent.jpg">
+      <h3>Hyundai Accent 2022</h3>
+      <p>5 pasajeros · Automático · Sedán</p>
+      <span>$28 / día</span>
+      <button onclick="reservarVehiculo('Hyundai Accent 2022','$28')">Alquilar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/onix.jpg">
+      <h3>Chevrolet Onix 2023</h3>
+      <p>5 pasajeros · Automático · Compacto</p>
+      <span>$30 / día</span>
+      <button onclick="reservarVehiculo('Chevrolet Onix 2023','$30')">Alquilar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/soluto.jpg">
+      <h3>Kia Soluto 2021</h3>
+      <p>5 pasajeros · Automático · Familiar</p>
+      <span>$32 / día</span>
+      <button onclick="reservarVehiculo('Kia Soluto 2021','$32')">Alquilar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/groove.jpg">
+      <h3>Chevrolet Groove 2023</h3>
+      <p>5 pasajeros · Automático · SUV</p>
+      <span>$35 / día</span>
+      <button onclick="reservarVehiculo('Chevrolet Groove 2023','$35')">Alquilar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/sonet.jpg">
+      <h3>Kia Sonet 2023</h3>
+      <p>5 pasajeros · Automático · SUV moderno</p>
+      <span>$37 / día</span>
+      <button onclick="reservarVehiculo('Kia Sonet 2023','$37')">Alquilar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/sportage.jpg">
+      <h3>Kia Sportage 2022</h3>
+      <p>5 pasajeros · Automático · SUV mediano</p>
+      <span>$41 / día</span>
+      <button onclick="reservarVehiculo('Kia Sportage 2022','$41')">Alquilar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/colorado.jpg">
+      <h3>Chevrolet Colorado 2021</h3>
+      <p>5 pasajeros · Automático · Pickup</p>
+      <span>$48 / día</span>
+      <button onclick="reservarVehiculo('Chevrolet Colorado 2021','$48')">Alquilar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/carnival.jpg">
+      <h3>Kia Carnival 2022</h3>
+      <p>7–8 pasajeros · Automático · Van</p>
+      <span>$80 / día</span>
+      <button onclick="reservarVehiculo('Kia Carnival 2022','$80')">Alquilar</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== NOSOTROS ===== -->
+<section id="nosotros" class="info-section bg-light">
+  <h2>¿Quiénes Somos?</h2>
+
+  <div class="cards-container">
+    <div class="info-card">
+      <h3>🚗 Flota Moderna</h3>
+      <p>Vehículos automáticos, seguros y en excelente estado.</p>
+    </div>
+
+    <div class="info-card">
+      <h3>⭐ Empresa Confiable</h3>
+      <p>Una de las mejores empresas de alquiler de vehículos en Guayaquil.</p>
+    </div>
+
+    <div class="info-card">
+      <h3>💰 Precios Justos</h3>
+      <p>Tarifas claras por día, sin costos ocultos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== UBICACIÓN ===== -->
+<section id="ubicacion" class="info-section">
+  <h2>📍 Nuestra Ubicación</h2>
+
+  <div class="ubicacion-grid">
+    <div>
+      <p>
+        Estamos ubicados en el <strong>Terminal Terrestre de Guayaquil</strong>,
+        facilitando el retiro inmediato del vehículo.
+      </p>
+      <ul>
+        <li>✔ Atención presencial</li>
+        <li>✔ Zona segura</li>
+        <li>✔ Fácil acceso</li>
+      </ul>
+    </div>
+
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps?q=Terminal+Terrestre+Guayaquil&output=embed"
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OPINIONES ===== -->
+<section id="opiniones" class="info-section bg-light">
+  <h2>💬 Opiniones</h2>
+
+  <form id="opinionForm" class="opinion-form">
+    <input type="text" id="nombreOpinion" placeholder="Tu nombre" required>
+    <textarea id="comentarioOpinion" placeholder="Escribe tu opinión" required></textarea>
+    <button type="submit">Enviar Opinión</button>
+  </form>
+
+  <div id="listaOpiniones"></div>
+</section>
+
+<!-- ===== JS ===== -->
+<script src="main.js"></script>
+<script src="js-login.js"></script>
+
+</body>
+</html>
